@@ -16,11 +16,11 @@
 ```yaml
 👩‍💻 Nom        : Marième Sambe
 🎓 Formation   : Licence 3 — Télé-informatique (Génie Logiciel & Réseaux)
-🏫 École       : ESTM Dakar (UCAD)
+🏫 École       : ESTM Dakar
 💼 Actuellement: Mémoire de fin de cycle + Initiation @ ITEA Group
 🌱 J'apprends  : Architecture cloud, DevOps, sécurité des SI
 🎯 Objectif    : Allier la tech au développement international 🌐
-💬 Langues     : Français (natif) · English (B1) · Wolof
+💬 Langues     : Français(C1) · English (B1) · Wolof(natif)
 ⚡ Fun fact    : Je pense que le code propre, c'est comme le thiéboudienne — 
                  il faut les bons ingrédients, dans le bon ordre 🍲
 ```
@@ -131,7 +131,7 @@
 
 ## 🎯 Ce qui m'anime en ce moment
 
-- 🎓 Finaliser mon **mémoire de fin de cycle** sur le déploiement automatisé Windows
+- 🎓 Finaliser mon **mémoire de fin de cycle** 
 - 💼 Décrocher un **stage / premier poste** en dev mobile ou full-stack  
 - 🌐 Préparer mon **Master 2027** à l'international (tech × développement)
 - 📚 Monter en compétences sur **DevOps, cloud et sécurité**
